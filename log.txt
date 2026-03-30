@@ -1,0 +1,628 @@
+1774867180: mosquitto version 2.0.21 starting
+1774867180: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774867180: Starting in local only mode. Connections will only be possible from clients running on this machine.
+1774867180: Create a configuration file which defines a listener to allow remote access.
+1774867180: For more details see https://mosquitto.org/documentation/authentication-methods/
+1774867180: Opening ipv4 listen socket on port 1883.
+1774867180: Opening ipv6 listen socket on port 1883.
+1774867180: mosquitto version 2.0.21 running
+1774868317: mosquitto version 2.0.21 terminating
+1774868317: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+1774868317: mosquitto version 2.0.21 starting
+1774868317: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774868317: Opening ipv4 listen socket on port 8883.
+1774868317: Opening ipv6 listen socket on port 8883.
+1774868317: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774868317: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774868317: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774868317: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774868317: mosquitto version 2.0.21 starting
+1774868317: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774868317: Opening ipv4 listen socket on port 8883.
+1774868317: Opening ipv6 listen socket on port 8883.
+1774868317: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774868317: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774868317: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774868317: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774868317: mosquitto version 2.0.21 starting
+1774868317: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774868317: Opening ipv4 listen socket on port 8883.
+1774868317: Opening ipv6 listen socket on port 8883.
+1774868317: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774868317: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774868317: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774868317: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774868318: mosquitto version 2.0.21 starting
+1774868318: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774868318: Opening ipv4 listen socket on port 8883.
+1774868318: Opening ipv6 listen socket on port 8883.
+1774868318: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774868318: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774868318: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774868318: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774868318: mosquitto version 2.0.21 starting
+1774868318: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774868318: Opening ipv4 listen socket on port 8883.
+1774868318: Opening ipv6 listen socket on port 8883.
+1774868318: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774868318: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774868318: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774868318: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872847: mosquitto version 2.0.21 starting
+1774872847: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872847: Opening ipv4 listen socket on port 8883.
+1774872847: Opening ipv6 listen socket on port 8883.
+1774872847: Error: Unable to load CA certificates. Check cafile "/home/naka/IoT/formation-Jour2/SecuIOTCours/certs/ca.crt".
+1774872847: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774872847: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774872847: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872848: mosquitto version 2.0.21 starting
+1774872848: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872848: Opening ipv4 listen socket on port 8883.
+1774872848: Opening ipv6 listen socket on port 8883.
+1774872848: Error: Unable to load CA certificates. Check cafile "/home/naka/IoT/formation-Jour2/SecuIOTCours/certs/ca.crt".
+1774872848: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774872848: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774872848: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872848: mosquitto version 2.0.21 starting
+1774872848: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872848: Opening ipv4 listen socket on port 8883.
+1774872848: Opening ipv6 listen socket on port 8883.
+1774872848: Error: Unable to load CA certificates. Check cafile "/home/naka/IoT/formation-Jour2/SecuIOTCours/certs/ca.crt".
+1774872848: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774872848: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774872848: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872848: mosquitto version 2.0.21 starting
+1774872848: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872848: Opening ipv4 listen socket on port 8883.
+1774872848: Opening ipv6 listen socket on port 8883.
+1774872848: Error: Unable to load CA certificates. Check cafile "/home/naka/IoT/formation-Jour2/SecuIOTCours/certs/ca.crt".
+1774872848: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774872848: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774872848: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872849: mosquitto version 2.0.21 starting
+1774872849: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872849: Opening ipv4 listen socket on port 8883.
+1774872849: Opening ipv6 listen socket on port 8883.
+1774872849: Error: Unable to load CA certificates. Check cafile "/home/naka/IoT/formation-Jour2/SecuIOTCours/certs/ca.crt".
+1774872849: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774872849: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774872849: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872992: mosquitto version 2.0.21 starting
+1774872992: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872992: Opening ipv4 listen socket on port 8883.
+1774872992: Opening ipv6 listen socket on port 8883.
+1774872992: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774872992: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774872992: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774872992: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872993: mosquitto version 2.0.21 starting
+1774872993: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872993: Opening ipv4 listen socket on port 8883.
+1774872993: Opening ipv6 listen socket on port 8883.
+1774872993: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774872993: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774872993: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774872993: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872993: mosquitto version 2.0.21 starting
+1774872993: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872993: Opening ipv4 listen socket on port 8883.
+1774872993: Opening ipv6 listen socket on port 8883.
+1774872993: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774872993: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774872993: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774872993: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872993: mosquitto version 2.0.21 starting
+1774872993: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872993: Opening ipv4 listen socket on port 8883.
+1774872993: Opening ipv6 listen socket on port 8883.
+1774872993: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774872993: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774872993: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774872993: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774872993: mosquitto version 2.0.21 starting
+1774872993: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774872993: Opening ipv4 listen socket on port 8883.
+1774872993: Opening ipv6 listen socket on port 8883.
+1774872993: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774872993: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774872993: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774872993: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873126: mosquitto version 2.0.21 starting
+1774873126: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873126: Opening ipv4 listen socket on port 8883.
+1774873126: Opening ipv6 listen socket on port 8883.
+1774873126: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873126: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873126: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873126: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873126: mosquitto version 2.0.21 starting
+1774873126: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873126: Opening ipv4 listen socket on port 8883.
+1774873126: Opening ipv6 listen socket on port 8883.
+1774873126: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873126: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873126: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873126: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873127: mosquitto version 2.0.21 starting
+1774873127: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873127: Opening ipv4 listen socket on port 8883.
+1774873127: Opening ipv6 listen socket on port 8883.
+1774873127: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873127: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873127: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873127: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873127: mosquitto version 2.0.21 starting
+1774873127: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873127: Opening ipv4 listen socket on port 8883.
+1774873127: Opening ipv6 listen socket on port 8883.
+1774873127: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873127: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873127: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873127: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873127: mosquitto version 2.0.21 starting
+1774873127: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873127: Opening ipv4 listen socket on port 8883.
+1774873127: Opening ipv6 listen socket on port 8883.
+1774873127: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873127: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873127: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873127: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873395: mosquitto version 2.0.21 starting
+1774873395: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873395: Opening ipv4 listen socket on port 8883.
+1774873395: Opening ipv6 listen socket on port 8883.
+1774873395: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873395: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873395: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873395: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873395: mosquitto version 2.0.21 starting
+1774873395: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873395: Opening ipv4 listen socket on port 8883.
+1774873395: Opening ipv6 listen socket on port 8883.
+1774873395: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873395: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873395: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873395: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873395: mosquitto version 2.0.21 starting
+1774873395: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873395: Opening ipv4 listen socket on port 8883.
+1774873395: Opening ipv6 listen socket on port 8883.
+1774873395: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873395: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873395: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873395: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873396: mosquitto version 2.0.21 starting
+1774873396: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873396: Opening ipv4 listen socket on port 8883.
+1774873396: Opening ipv6 listen socket on port 8883.
+1774873396: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873396: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873396: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873396: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873396: mosquitto version 2.0.21 starting
+1774873396: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873396: Opening ipv4 listen socket on port 8883.
+1774873396: Opening ipv6 listen socket on port 8883.
+1774873396: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873396: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873396: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873396: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873473: mosquitto version 2.0.21 starting
+1774873473: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873473: Opening ipv4 listen socket on port 8883.
+1774873473: Opening ipv6 listen socket on port 8883.
+1774873473: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873473: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873473: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873473: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873474: mosquitto version 2.0.21 starting
+1774873474: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873474: Opening ipv4 listen socket on port 8883.
+1774873474: Opening ipv6 listen socket on port 8883.
+1774873474: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873474: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873474: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873474: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873474: mosquitto version 2.0.21 starting
+1774873474: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873474: Opening ipv4 listen socket on port 8883.
+1774873474: Opening ipv6 listen socket on port 8883.
+1774873474: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873474: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873474: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873474: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873474: mosquitto version 2.0.21 starting
+1774873474: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873474: Opening ipv4 listen socket on port 8883.
+1774873474: Opening ipv6 listen socket on port 8883.
+1774873474: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873474: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873474: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873474: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873474: mosquitto version 2.0.21 starting
+1774873474: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873474: Opening ipv4 listen socket on port 8883.
+1774873474: Opening ipv6 listen socket on port 8883.
+1774873474: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873474: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873474: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873474: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873648: mosquitto version 2.0.21 starting
+1774873648: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873648: Opening ipv4 listen socket on port 8883.
+1774873648: Opening ipv6 listen socket on port 8883.
+1774873648: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873648: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873648: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873648: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873648: mosquitto version 2.0.21 starting
+1774873648: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873648: Opening ipv4 listen socket on port 8883.
+1774873648: Opening ipv6 listen socket on port 8883.
+1774873648: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873648: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873648: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873648: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873649: mosquitto version 2.0.21 starting
+1774873649: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873649: Opening ipv4 listen socket on port 8883.
+1774873649: Opening ipv6 listen socket on port 8883.
+1774873649: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873649: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873649: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873649: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873649: mosquitto version 2.0.21 starting
+1774873649: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873649: Opening ipv4 listen socket on port 8883.
+1774873649: Opening ipv6 listen socket on port 8883.
+1774873649: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873649: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873649: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873649: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873649: mosquitto version 2.0.21 starting
+1774873649: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873649: Opening ipv4 listen socket on port 8883.
+1774873649: Opening ipv6 listen socket on port 8883.
+1774873649: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873649: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873649: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873649: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873774: mosquitto version 2.0.21 starting
+1774873774: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873774: Opening ipv4 listen socket on port 8883.
+1774873774: Opening ipv6 listen socket on port 8883.
+1774873774: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873774: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873774: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873774: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873774: mosquitto version 2.0.21 starting
+1774873774: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873774: Opening ipv4 listen socket on port 8883.
+1774873774: Opening ipv6 listen socket on port 8883.
+1774873774: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873774: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873774: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873774: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873775: mosquitto version 2.0.21 starting
+1774873775: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873775: Opening ipv4 listen socket on port 8883.
+1774873775: Opening ipv6 listen socket on port 8883.
+1774873775: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873775: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873775: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873775: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873775: mosquitto version 2.0.21 starting
+1774873775: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873775: Opening ipv4 listen socket on port 8883.
+1774873775: Opening ipv6 listen socket on port 8883.
+1774873775: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873775: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873775: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873775: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873775: mosquitto version 2.0.21 starting
+1774873775: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873775: Opening ipv4 listen socket on port 8883.
+1774873775: Opening ipv6 listen socket on port 8883.
+1774873775: Error: Unable to load CA certificates. Check cafile "/etc/mosquitto/certs/ca.crt".
+1774873775: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873775: OpenSSL Error[1]: error:10000080:BIO routines::no such file
+1774873775: OpenSSL Error[2]: error:05880020:x509 certificate routines::BIO lib
+1774873898: mosquitto version 2.0.21 starting
+1774873898: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873898: Opening ipv4 listen socket on port 8883.
+1774873898: Opening ipv6 listen socket on port 8883.
+1774873898: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873898: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873898: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873898: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873898: mosquitto version 2.0.21 starting
+1774873898: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873898: Opening ipv4 listen socket on port 8883.
+1774873898: Opening ipv6 listen socket on port 8883.
+1774873898: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873898: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873898: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873898: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873899: mosquitto version 2.0.21 starting
+1774873899: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873899: Opening ipv4 listen socket on port 8883.
+1774873899: Opening ipv6 listen socket on port 8883.
+1774873899: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873899: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873899: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873899: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873899: mosquitto version 2.0.21 starting
+1774873899: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873899: Opening ipv4 listen socket on port 8883.
+1774873899: Opening ipv6 listen socket on port 8883.
+1774873899: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873899: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873899: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873899: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873899: mosquitto version 2.0.21 starting
+1774873899: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873899: Opening ipv4 listen socket on port 8883.
+1774873899: Opening ipv6 listen socket on port 8883.
+1774873899: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873899: OpenSSL Error[0]: error:80000002:system library::No such file or directory
+1774873899: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873899: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873955: mosquitto version 2.0.21 starting
+1774873955: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873955: Opening ipv4 listen socket on port 8883.
+1774873955: Opening ipv6 listen socket on port 8883.
+1774873955: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873955: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873955: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873955: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873955: mosquitto version 2.0.21 starting
+1774873955: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873955: Opening ipv4 listen socket on port 8883.
+1774873955: Opening ipv6 listen socket on port 8883.
+1774873955: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873955: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873955: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873955: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873956: mosquitto version 2.0.21 starting
+1774873956: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873956: Opening ipv4 listen socket on port 8883.
+1774873956: Opening ipv6 listen socket on port 8883.
+1774873956: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873956: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873956: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873956: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873956: mosquitto version 2.0.21 starting
+1774873956: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873956: Opening ipv4 listen socket on port 8883.
+1774873956: Opening ipv6 listen socket on port 8883.
+1774873956: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873956: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873956: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873956: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774873956: mosquitto version 2.0.21 starting
+1774873956: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774873956: Opening ipv4 listen socket on port 8883.
+1774873956: Opening ipv6 listen socket on port 8883.
+1774873956: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774873956: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774873956: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774873956: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874007: mosquitto version 2.0.21 starting
+1774874007: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874007: Opening ipv4 listen socket on port 8883.
+1774874007: Opening ipv6 listen socket on port 8883.
+1774874007: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874007: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874007: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874007: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874008: mosquitto version 2.0.21 starting
+1774874008: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874008: Opening ipv4 listen socket on port 8883.
+1774874008: Opening ipv6 listen socket on port 8883.
+1774874008: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874008: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874008: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874008: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874008: mosquitto version 2.0.21 starting
+1774874008: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874008: Opening ipv4 listen socket on port 8883.
+1774874008: Opening ipv6 listen socket on port 8883.
+1774874008: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874008: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874008: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874008: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874008: mosquitto version 2.0.21 starting
+1774874008: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874008: Opening ipv4 listen socket on port 8883.
+1774874008: Opening ipv6 listen socket on port 8883.
+1774874008: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874008: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874008: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874008: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874009: mosquitto version 2.0.21 starting
+1774874009: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874009: Opening ipv4 listen socket on port 8883.
+1774874009: Opening ipv6 listen socket on port 8883.
+1774874009: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874009: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874009: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874009: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874160: mosquitto version 2.0.21 starting
+1774874160: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874160: Opening ipv4 listen socket on port 8883.
+1774874160: Opening ipv6 listen socket on port 8883.
+1774874160: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874160: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874160: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874160: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874160: mosquitto version 2.0.21 starting
+1774874160: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874160: Opening ipv4 listen socket on port 8883.
+1774874160: Opening ipv6 listen socket on port 8883.
+1774874160: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874160: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874160: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874160: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874160: mosquitto version 2.0.21 starting
+1774874160: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874160: Opening ipv4 listen socket on port 8883.
+1774874160: Opening ipv6 listen socket on port 8883.
+1774874160: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874160: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874160: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874160: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874160: mosquitto version 2.0.21 starting
+1774874160: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874160: Opening ipv4 listen socket on port 8883.
+1774874160: Opening ipv6 listen socket on port 8883.
+1774874160: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874160: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874160: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874160: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874161: mosquitto version 2.0.21 starting
+1774874161: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874161: Opening ipv4 listen socket on port 8883.
+1774874161: Opening ipv6 listen socket on port 8883.
+1774874161: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874161: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874161: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874161: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874444: mosquitto version 2.0.21 starting
+1774874444: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874444: Opening ipv4 listen socket on port 8883.
+1774874444: Opening ipv6 listen socket on port 8883.
+1774874444: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874444: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874444: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874444: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874444: mosquitto version 2.0.21 starting
+1774874444: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874444: Opening ipv4 listen socket on port 8883.
+1774874444: Opening ipv6 listen socket on port 8883.
+1774874444: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874444: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874444: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874444: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874444: mosquitto version 2.0.21 starting
+1774874444: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874444: Opening ipv4 listen socket on port 8883.
+1774874444: Opening ipv6 listen socket on port 8883.
+1774874444: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874444: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874444: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874444: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874444: mosquitto version 2.0.21 starting
+1774874444: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874444: Opening ipv4 listen socket on port 8883.
+1774874444: Opening ipv6 listen socket on port 8883.
+1774874444: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874444: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874444: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874444: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874445: mosquitto version 2.0.21 starting
+1774874445: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874445: Opening ipv4 listen socket on port 8883.
+1774874445: Opening ipv6 listen socket on port 8883.
+1774874445: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874445: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874445: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874445: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874508: mosquitto version 2.0.21 starting
+1774874508: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874508: Opening ipv4 listen socket on port 8883.
+1774874508: Opening ipv6 listen socket on port 8883.
+1774874508: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874508: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874508: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874508: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874509: mosquitto version 2.0.21 starting
+1774874509: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874509: Opening ipv4 listen socket on port 8883.
+1774874509: Opening ipv6 listen socket on port 8883.
+1774874509: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874509: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874509: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874509: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874509: mosquitto version 2.0.21 starting
+1774874509: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874509: Opening ipv4 listen socket on port 8883.
+1774874509: Opening ipv6 listen socket on port 8883.
+1774874509: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874509: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874509: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874509: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874509: mosquitto version 2.0.21 starting
+1774874509: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874509: Opening ipv4 listen socket on port 8883.
+1774874509: Opening ipv6 listen socket on port 8883.
+1774874509: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874509: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874509: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874509: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874509: mosquitto version 2.0.21 starting
+1774874509: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874509: Opening ipv4 listen socket on port 8883.
+1774874509: Opening ipv6 listen socket on port 8883.
+1774874509: Error: Unable to load server key file "/etc/mosquitto/certs/broker.key". Check keyfile.
+1774874509: OpenSSL Error[0]: error:8000000D:system library::Permission denied
+1774874509: OpenSSL Error[1]: error:10080002:BIO routines::system lib
+1774874509: OpenSSL Error[2]: error:0A080002:SSL routines::system lib
+1774874533: mosquitto version 2.0.21 starting
+1774874533: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774874533: Opening ipv4 listen socket on port 8883.
+1774874533: Opening ipv6 listen socket on port 8883.
+1774874533: mosquitto version 2.0.21 running
+1774874546: New connection from 127.0.0.1:53816 on port 8883.
+1774874546: OpenSSL Error[0]: error:0A000438:SSL routines::tlsv1 alert internal error
+1774874546: Client <unknown> disconnected: Protocol error.
+1774874564: New connection from 127.0.0.1:34872 on port 8883.
+1774874564: OpenSSL Error[0]: error:0A000438:SSL routines::tlsv1 alert internal error
+1774874564: Client <unknown> disconnected: Protocol error.
+1774874672: New connection from 127.0.0.1:42832 on port 8883.
+1774874672: OpenSSL Error[0]: error:0A000438:SSL routines::tlsv1 alert internal error
+1774874672: Client <unknown> disconnected: Protocol error.
+1774874776: New connection from 127.0.0.1:48340 on port 8883.
+1774874776: OpenSSL Error[0]: error:0A000438:SSL routines::tlsv1 alert internal error
+1774874776: Client <unknown> disconnected: Protocol error.
+1774875615: New connection from 127.0.0.1:41838 on port 8883.
+1774875615: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875615: Client <unknown> disconnected: Protocol error.
+1774875627: mosquitto version 2.0.21 terminating
+1774875627: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+1774875627: mosquitto version 2.0.21 starting
+1774875627: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774875627: Opening ipv4 listen socket on port 8883.
+1774875627: Opening ipv6 listen socket on port 8883.
+1774875627: mosquitto version 2.0.21 running
+1774875629: New connection from 127.0.0.1:49094 on port 8883.
+1774875629: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875629: Client <unknown> disconnected: Protocol error.
+1774875675: New connection from 127.0.0.1:57950 on port 8883.
+1774875675: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875675: Client <unknown> disconnected: Protocol error.
+1774875703: New connection from 127.0.0.1:43768 on port 8883.
+1774875703: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875703: Client <unknown> disconnected: Protocol error.
+1774875730: New connection from 127.0.0.1:53782 on port 8883.
+1774875730: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875730: Client <unknown> disconnected: Protocol error.
+1774875750: New connection from 127.0.0.1:56506 on port 8883.
+1774875750: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875750: Client <unknown> disconnected: Protocol error.
+1774875964: mosquitto version 2.0.21 terminating
+1774875964: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+1774875964: mosquitto version 2.0.21 starting
+1774875964: Config loaded from /etc/mosquitto/mosquitto.conf.
+1774875964: Opening ipv4 listen socket on port 8883.
+1774875964: Opening ipv6 listen socket on port 8883.
+1774875964: mosquitto version 2.0.21 running
+1774875968: New connection from 127.0.0.1:51428 on port 8883.
+1774875968: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774875968: Client <unknown> disconnected: Protocol error.
+1774876087: New connection from 127.0.0.1:51536 on port 8883.
+1774876087: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1774876087: Client <unknown> disconnected: Protocol error.
+1774876102: New connection from 127.0.0.1:52222 on port 8883.
+1774876102: OpenSSL Error[0]: error:0A000418:SSL routines::tlsv1 alert unknown ca
+1774876102: Client <unknown> disconnected: Protocol error.
